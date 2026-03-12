@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+tdd_guard_project_root = "C:/Users/Ventas/Desktop/Super focus app"

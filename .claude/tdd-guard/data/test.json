@@ -1,0 +1,104 @@
+{
+  "testModules": [
+    {
+      "moduleId": "tests/test_server/test_app.py",
+      "tests": [
+        {
+          "name": "test_start_session_success",
+          "fullName": "tests/test_server/test_app.py::test_start_session_success",
+          "state": "passed"
+        },
+        {
+          "name": "test_start_session_missing_body",
+          "fullName": "tests/test_server/test_app.py::test_start_session_missing_body",
+          "state": "passed"
+        },
+        {
+          "name": "test_start_session_missing_session_id",
+          "fullName": "tests/test_server/test_app.py::test_start_session_missing_session_id",
+          "state": "passed"
+        },
+        {
+          "name": "test_start_session_empty_session_id",
+          "fullName": "tests/test_server/test_app.py::test_start_session_empty_session_id",
+          "state": "passed"
+        },
+        {
+          "name": "test_start_session_already_active",
+          "fullName": "tests/test_server/test_app.py::test_start_session_already_active",
+          "state": "passed"
+        },
+        {
+          "name": "test_end_session_success",
+          "fullName": "tests/test_server/test_app.py::test_end_session_success",
+          "state": "passed"
+        },
+        {
+          "name": "test_end_session_returns_required_fields",
+          "fullName": "tests/test_server/test_app.py::test_end_session_returns_required_fields",
+          "state": "passed"
+        },
+        {
+          "name": "test_end_session_no_active_session",
+          "fullName": "tests/test_server/test_app.py::test_end_session_no_active_session",
+          "state": "passed"
+        },
+        {
+          "name": "test_end_session_wrong_session_id",
+          "fullName": "tests/test_server/test_app.py::test_end_session_wrong_session_id",
+          "state": "passed"
+        },
+        {
+          "name": "test_end_session_missing_session_id",
+          "fullName": "tests/test_server/test_app.py::test_end_session_missing_session_id",
+          "state": "passed"
+        }
+      ]
+    },
+    {
+      "moduleId": "tests/test_server/test_session_manager.py",
+      "tests": [
+        {
+          "name": "test_initial_state_is_inactive",
+          "fullName": "tests/test_server/test_session_manager.py::test_initial_state_is_inactive",
+          "state": "passed"
+        },
+        {
+          "name": "test_start_activates_session",
+          "fullName": "tests/test_server/test_session_manager.py::test_start_activates_session",
+          "state": "passed"
+        },
+        {
+          "name": "test_start_stores_session_id",
+          "fullName": "tests/test_server/test_session_manager.py::test_start_stores_session_id",
+          "state": "passed"
+        },
+        {
+          "name": "test_start_when_already_active_raises",
+          "fullName": "tests/test_server/test_session_manager.py::test_start_when_already_active_raises",
+          "state": "passed"
+        },
+        {
+          "name": "test_end_returns_session_object",
+          "fullName": "tests/test_server/test_session_manager.py::test_end_returns_session_object",
+          "state": "passed"
+        },
+        {
+          "name": "test_end_deactivates_session",
+          "fullName": "tests/test_server/test_session_manager.py::test_end_deactivates_session",
+          "state": "passed"
+        },
+        {
+          "name": "test_end_when_not_active_raises",
+          "fullName": "tests/test_server/test_session_manager.py::test_end_when_not_active_raises",
+          "state": "passed"
+        },
+        {
+          "name": "test_get_session_id_when_inactive_returns_none",
+          "fullName": "tests/test_server/test_session_manager.py::test_get_session_id_when_inactive_returns_none",
+          "state": "passed"
+        }
+      ]
+    }
+  ]
+}
